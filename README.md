@@ -1,24 +1,9 @@
+Program na začátku přehraje vánoční melodii, zobrazí nápis AHOJ a obličej v menu.
 
-> Otevřít tuto stránku v aplikaci [https://maomi0906.github.io/microbit/](https://maomi0906.github.io/microbit/)
+- Třesení: překvapení (leknutí) doprovázené zvukem.
+- Dotyk loga: smích se slzami a zvukovým efektem.
+- Tlačítko A: hra Úhyb (ovládání náklonem).
+- Tlačítko B: hra Had (ovládání náklonem, náhodně se objevující jablka).
+- Tlačítka A+B: zobrazí se vločka, přehraje se vánoční hudba a nápis VESELÉ VÁNOCE.
 
-## Použít jako rozšíření
-
-Tento repozitář lze přidat jako **rozšíření** v aplikaci MakeCode.
-
-* otevřít [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* klikněte na možnost **Nový projekt**
-* klikněte na možnost **Rozšíření** v nabídce s ozubeným kolem
-* vyhledat **https://github.com/maomi0906/microbit** a importovat
-
-## Upravit tento projekt
-
-Slouží k úpravě tohoto úložiště v aplikaci MakeCode.
-
-* otevřít [https://makecode.microbit.org/](https://makecode.microbit.org/)
-* klikněte na možnost **Import** a poté na **Import adresy URL**
-* vložte **https://github.com/maomi0906/microbit** a klikněte na možnost import
-
-#### Metadata (slouží k vyhledávání, vykreslování)
-
-* for PXT/microbit
-<script src="https://makecode.com/gh-pages-embed.js"></script><script>makeCodeRender("{{ site.makecode.home_url }}", "{{ site.github.owner_name }}/{{ site.github.repository_name }}");</script>
+Při prohře se bod představující hráče přibližně na jednu sekundu zvětší a přehraje se smutný zvuk. Poté se program vrátí do hlavního menu.
